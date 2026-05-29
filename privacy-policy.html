@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — QR Studio</title>
+  <meta name="description" content="QR Studio privacy policy. We collect no personal data. All QR code generation happens locally in your browser.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://viviannjeri111.github.io/qr-studio/privacy-policy.html">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c1118'/%3E%3Crect x='4' y='4' width='10' height='10' rx='1.5' stroke='%2300c896' stroke-width='2' fill='none'/%3E%3Crect x='18' y='4' width='10' height='10' rx='1.5' stroke='%2300c896' stroke-width='2' fill='none'/%3E%3Crect x='4' y='18' width='10' height='10' rx='1.5' stroke='%2300c896' stroke-width='2' fill='none'/%3E%3Crect x='6.5' y='6.5' width='5' height='5' rx='0.5' fill='%2300c896'/%3E%3Crect x='20.5' y='6.5' width='5' height='5' rx='0.5' fill='%2300c896'/%3E%3Crect x='6.5' y='20.5' width='5' height='5' rx='0.5' fill='%2300c896'/%3E%3Crect x='18' y='18' width='4' height='4' rx='0.5' fill='%2300c896'/%3E%3Crect x='24' y='18' width='4' height='4' rx='0.5' fill='%2300c896'/%3E%3Crect x='18' y='24' width='4' height='4' rx='0.5' fill='%2300c896'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent:        #00c896;
+      --accent-dim:    rgba(0,200,150,0.1);
+      --accent-border: rgba(0,200,150,0.22);
+      --bg:            #07090f;
+      --surface:       #0c1118;
+      --elevated:      #101720;
+      --text:          #dde6f4;
+      --text-2:        #7a8fa6;
+      --text-3:        #3f5066;
+      --border:        rgba(255,255,255,0.055);
+      --border-h:      rgba(255,255,255,0.1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.75;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    .blob {
+      position: fixed; border-radius: 50%;
+      pointer-events: none; z-index: 0;
+    }
+    .blob-1 {
+      top: -200px; right: -100px;
+      width: 600px; height: 600px;
+      background: radial-gradient(ellipse, rgba(0,200,150,0.06) 0%, transparent 68%);
+    }
+
+    header {
+      position: relative; z-index: 10;
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+    .header-inner {
+      max-width: 760px; margin: 0 auto;
+      padding: 1.1rem 1.5rem;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo {
+      display: flex; align-items: center; gap: 11px;
+      text-decoration: none;
+    }
+    .logo-mark {
+      width: 38px; height: 38px;
+      background: var(--accent-dim);
+      border: 1px solid var(--accent-border);
+      border-radius: 11px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .logo-name {
+      font-size: 1.2rem; font-weight: 700;
+      letter-spacing: -0.025em; color: var(--text);
+    }
+    .back-link {
+      font-size: 0.875rem; color: var(--text-3);
+      text-decoration: none;
+      display: flex; align-items: center; gap: 6px;
+      transition: color 0.15s ease;
+    }
+    .back-link:hover { color: var(--accent); }
+
+    main {
+      max-width: 760px; margin: 0 auto;
+      padding: 3rem 1.5rem 5rem;
+      position: relative; z-index: 1;
+    }
+
+    .page-label {
+      font-size: 0.78rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.1em;
+      color: var(--accent); margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 700; letter-spacing: -0.03em;
+      color: var(--text); line-height: 1.1;
+      margin-bottom: 0.75rem;
+    }
+    .last-updated {
+      font-size: 0.875rem; color: var(--text-3);
+      margin-bottom: 3rem;
+    }
+
+    .section {
+      margin-bottom: 2.5rem;
+      padding: 1.75rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    }
+
+    h2 {
+      font-size: 1.15rem; font-weight: 600;
+      color: var(--text); letter-spacing: -0.015em;
+      margin-bottom: 0.9rem;
+      display: flex; align-items: center; gap: 10px;
+    }
+    h2 .icon {
+      width: 28px; height: 28px;
+      background: var(--accent-dim);
+      border: 1px solid var(--accent-border);
+      border-radius: 7px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+
+    p {
+      font-size: 0.975rem; color: var(--text-2);
+      margin-bottom: 0.85rem;
+    }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      display: flex; flex-direction: column; gap: 8px;
+      margin-top: 0.5rem;
+    }
+    li {
+      font-size: 0.975rem; color: var(--text-2);
+      display: flex; gap: 10px; align-items: flex-start;
+    }
+    li::before {
+      content: '→';
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .highlight-box {
+      background: var(--accent-dim);
+      border: 1px solid var(--accent-border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+    .highlight-box p {
+      color: var(--text);
+      font-weight: 500;
+      margin: 0;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .third-party-item {
+      display: flex; flex-direction: column;
+      padding: 0.9rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .third-party-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .third-party-name {
+      font-size: 0.95rem; font-weight: 600; color: var(--text);
+      margin-bottom: 3px;
+    }
+    .third-party-desc {
+      font-size: 0.875rem; color: var(--text-2);
+    }
+
+    footer {
+      position: relative; z-index: 1;
+      border-top: 1px solid var(--border);
+      padding: 1.5rem;
+      text-align: center;
+    }
+    footer p {
+      font-size: 0.875rem; color: var(--text-3); margin: 0;
+    }
+    footer a {
+      color: var(--text-3); transition: color 0.15s ease;
+    }
+    footer a:hover { color: var(--accent); }
+
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--border-h); border-radius: 2px; }
+  </style>
+</head>
+<body>
+  <div class="blob blob-1"></div>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="3" width="7" height="7" rx="1.2" stroke="#00c896" stroke-width="1.8"/>
+            <rect x="14" y="3" width="7" height="7" rx="1.2" stroke="#00c896" stroke-width="1.8"/>
+            <rect x="3" y="14" width="7" height="7" rx="1.2" stroke="#00c896" stroke-width="1.8"/>
+            <rect x="5.2" y="5.2" width="2.6" height="2.6" rx="0.4" fill="#00c896"/>
+            <rect x="16.2" y="5.2" width="2.6" height="2.6" rx="0.4" fill="#00c896"/>
+            <rect x="5.2" y="16.2" width="2.6" height="2.6" rx="0.4" fill="#00c896"/>
+            <rect x="14" y="14" width="2.2" height="2.2" rx="0.3" fill="#00c896"/>
+            <rect x="17.8" y="14" width="3.2" height="3.2" rx="0.3" fill="#00c896"/>
+            <rect x="14" y="17.8" width="3.2" height="3.2" rx="0.3" fill="#00c896"/>
+          </svg>
+        </div>
+        <span class="logo-name">QR Studio</span>
+      </a>
+      <a href="index.html" class="back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+        Back to app
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <p class="page-label">Legal</p>
+    <h1>Privacy Policy</h1>
+    <p class="last-updated">Last updated: May 30, 2026</p>
+
+    <!-- Summary box -->
+    <div class="section" style="margin-bottom:2rem;">
+      <div class="highlight-box">
+        <p>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00c896" stroke-width="2" style="display:inline;vertical-align:middle;margin-right:6px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          The short version: QR Studio collects no personal data. All QR code generation happens entirely in your browser. Nothing is sent to or stored on any server.
+        </p>
+      </div>
+    </div>
+
+    <!-- Who we are -->
+    <div class="section">
+      <h2>
+        <span class="icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00c896" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        </span>
+        Who We Are
+      </h2>
+      <p>QR Studio is a free, browser-based QR code generator. This privacy policy explains how we handle (or more accurately, do not handle) any information when you use our tool.</p>
+    </div>
+
+    <!-- Data we collect -->
+    <div class="section">
+      <h2>
+        <span class="icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00c896" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+        </span>
+        Data We Collect
+      </h2>
+      <p>We collect <strong style="color:var(--text);">no personal data whatsoever</strong>. Specifically, we do not collect:</p>
+      <ul>
+        <li>Your name, email address, or any contact information</li>
+        <li>The content you enter into QR Studio (URLs, WiFi passwords, phone numbers, etc.)</li>
+        <li>Any QR codes you generate</li>
+        <li>Your IP address or location</li>
+        <li>Browser fingerprints or device identifiers</li>
+        <li>Usage statistics or analytics</li>
+      </ul>
+    </div>
+
+    <!-- How it works -->
+    <div class="section">
+      <h2>
+        <span class="icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00c896" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </span>
+        How QR Generation Works
+      </h2>
+      <p>All QR code generation is performed entirely <strong style="color:var(--text);">locally in your browser</strong> using JavaScript. When you type content and a QR code appears on screen, that process happens on your device.</p>
+      <p>No data is transmitted to any external server at any point during QR generation. The tool works without an internet connection (once the page has loaded) because there is no server-side processing involved.</p>
+    </div>
+
+    <!-- Cookies -->
+    <div class="section">
+      <h2>
+        <span class="icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00c896" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </span>
+        Cookies &amp; Local Storage
+      </h2>
+      <p>QR Studio does <strong style="color:var(--text);">not use cookies</strong> and does not write anything to your browser's local storage or session storage. Your settings (colours, size, error correction) are kept only in the page's memory and are lost when you close or refresh the tab.</p>
+    </div>
+
+    <!-- Third-party services -->
+    <div class="section">
+      <h2>
+        <span class="icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00c896" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </span>
+        Third-Party Services
+      </h2>
+      <p>To load the page, your browser makes requests to the following third-party CDNs. Each has its own privacy policy:</p>
+      <div style="margin-top:1rem;">
+        <div class="third-party-item">
+          <span class="third-party-name">Google Fonts</span>
+          <span class="third-party-desc">Serves the Space Grotesk typeface. Google may log your IP address when your browser fetches the font files. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</span>
+        </div>
+        <div class="third-party-item">
+          <span class="third-party-name">Cloudflare cdnjs</span>
+          <span class="third-party-desc">Serves the QRCode.js library. Cloudflare may log standard access data. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's Privacy Policy</a>.</span>
+        </div>
+        <div class="third-party-item">
+          <span class="third-party-name">Tailwind CSS CDN</span>
+          <span class="third-party-desc">Serves the Tailwind CSS framework. See the <a href="https://tailwindcss.com/privacy-policy" target="_blank" rel="noopener">Tailwind CSS Privacy Policy</a>.</span>
+        </div>
+      </div>
+      <p style="margin-top:1rem;">Beyond the initial page load, none of these services receive any of the content you enter into QR Studio.</p>
+    </div>
+
+    <!-- Children -->
+    <div class="section">
+      <h2>
+        <span class="icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00c896" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </span>
+        Children's Privacy
+      </h2>
+      <p>QR Studio does not knowingly collect any information from anyone, including children under the age of 13. Since we collect no data at all, there is nothing specific to children to address.</p>
+    </div>
+
+    <!-- Changes -->
+    <div class="section">
+      <h2>
+        <span class="icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00c896" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+        </span>
+        Changes to This Policy
+      </h2>
+      <p>We may update this privacy policy from time to time. Any changes will be posted on this page with an updated revision date. As we collect no personal data, changes are unlikely to affect you in a meaningful way.</p>
+    </div>
+
+    <!-- Contact -->
+    <div class="section">
+      <h2>
+        <span class="icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00c896" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </span>
+        Contact
+      </h2>
+      <p>If you have any questions about this privacy policy, feel free to reach out:</p>
+      <p><a href="mailto:your@email.com">your@email.com</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      <a href="index.html">← Back to QR Studio</a>
+      &nbsp;·&nbsp;
+      © 2026 QR Studio. All rights reserved.
+    </p>
+  </footer>
+</body>
+</html>
