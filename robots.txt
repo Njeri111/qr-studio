@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://viviannjeri111.github.io/qr-studio/sitemap.xml
+Sitemap: https://Njeri111.github.io/qr-studio/sitemap.xml
